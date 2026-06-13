@@ -5,7 +5,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 // Ganti URL ini dengan URL repositori GitHub Anda
-                git branch: 'main', url: 'https://github.com/username-anda/php-app.git'
+                git branch: 'main', url: ''https://github.com/firawan22/php-sederhana.git''
             }
         }
 
