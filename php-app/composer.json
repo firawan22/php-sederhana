@@ -1,0 +1,7 @@
+{
+  "name": "tugas/php-app",
+  "description": "Proyek PHP sederhana untuk pipeline Jenkins",
+  "require-dev": {
+    "phpunit/phpunit": "^10.0"
+  }
+}
